@@ -50,7 +50,7 @@
 
 * [Ивенты](events/event.md)
 * [Захват Энда](events/end.md)
-* [Замок с бункером](events/castle.md)
+* [Замок на нулевых](events/castle.md)
 * [Ядро Солнца](events/core_sun.md)
 * [Боссы](events/boss.md)
 
