@@ -45,8 +45,6 @@ icon: chess
 {% stepper %}
 {% step %}
 #### Откройте меню рассадника и выберите категорию «Добыть рассадник»
-
-
 {% endstep %}
 
 {% step %}
@@ -67,6 +65,10 @@ icon: chess
 #### После выполнения всех заданий вы сможете забрать спавнер
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/spawner_complete.png" alt=""><figcaption></figcaption></figure></div>
+
+{% hint style="info" %}
+Когда вы выполните задания, то выпадает спавнер со свиньей, независимо оттого, какой моб был до выполнения заданий в рассаднике.
+{% endhint %}
 {% endstep %}
 {% endstepper %}
 
@@ -77,4 +79,3 @@ icon: chess
 {% hint style="info" %}
 Чтобы добыть данный рассадник испытаний, вам потребуется гораздо больше усилий, чем для обычного рассадника.
 {% endhint %}
-

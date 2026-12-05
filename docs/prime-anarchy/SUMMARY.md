@@ -8,6 +8,7 @@
 * [Скупец](money/buyer.md)
 * [Биржа](money/exchange.md)
 * [Аукцион](money/auction.md)
+* [Ломбард](money/pawnshop.md)
 
 ## Предметы и блоки <a href="#items" id="items"></a>
 
