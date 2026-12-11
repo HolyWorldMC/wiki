@@ -30,6 +30,16 @@ layout:
 # Список изменений
 
 {% updates format="full" %}
+{% update date="2026-12-11" tags="improvement,fix" %}
+## Дайджест за 11/12/2026
+
+Узнайте, что сделала наша команда по истечению прошлой недели.
+
+<figure><img src=".gitbook/assets/weekly.png" alt=""><figcaption></figcaption></figure>
+
+<a href="2026/2026-12-11.md" class="button primary">Читать подробнее</a><a href="https://wiki.holyworld.me/lite" class="button secondary">Документация</a>
+
+{% endupdate %}
 {% update date="2026-12-04" tags="improvement,fix" %}
 ## Дайджест за 04/12/2026
 
