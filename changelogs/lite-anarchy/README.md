@@ -30,6 +30,16 @@ layout:
 # Список изменений
 
 {% updates format="full" %}
+{% update date="2027-01-01" tags="improvement,fix" %}
+## Дайджест за 01/01/2027
+
+Узнайте, что сделала наша команда по истечению прошлой недели.
+
+<figure><img src=".gitbook/assets/weekly.png" alt=""><figcaption></figcaption></figure>
+
+<a href="2027/2027-01-01.md" class="button primary">Читать подробнее</a><a href="https://wiki.holyworld.me/lite" class="button secondary">Документация</a>
+
+{% endupdate %}
 {% update date="26/12/2026 15:00" tags="feature" %}
 ## Вайп на режиме Лайт Анархия — 26/12/2026 15:00
 
